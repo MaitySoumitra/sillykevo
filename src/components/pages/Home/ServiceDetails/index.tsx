@@ -2,6 +2,13 @@ import type { CSSProperties } from "react";
 import { useParams, Link, Navigate } from "react-router-dom";
 import PageBanner from "@/components/common/PageBanner";
 import Icon from "@/components/common/Icon";
+import child_magician from "../../../../assets/child_magician.png";
+import balloon_artists from "../../../../assets/balloon-artists.png";
+import visual_storytellers from "../../../../assets/visual-storytellers.png";
+import facepainters from "../../../../assets/facepainters.png";
+import strolling_magic from "../../../../assets/strolling-magic.png";
+import clowns from "../../../../assets/clowns.jpg";
+import party_characters from "../../../../assets/party-characters.png";
 
 /* ───────────── Typography & Glyphs ───────────── */
 
@@ -137,7 +144,7 @@ const SERVICE_DETAILS: Record<string, ServiceDetailData> = {
     eyebrow: "Interactive Stage & Comedy Magic",
     subtitle: "High-energy magic shows packed with laughter, mystery, and audience participation",
     image:
-      "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=1000&q=80",
+      child_magician,
     ageGroup: "Ages 3–7 (Kevo Klown) & 8+ / Adults (Silly Kevo)",
     duration: "30 – 45 Minutes",
     idealFor: "Birthdays, Schools, Libraries & Corporate Banquets",
@@ -171,8 +178,7 @@ const SERVICE_DETAILS: Record<string, ServiceDetailData> = {
     title: "Balloon Artists",
     eyebrow: "Live Balloon Twisting & Décor",
     subtitle: "Custom balloon animals, wearable headbands, and colorful sculptures made right before your eyes",
-    image:
-      "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1000&q=80",
+    image: balloon_artists,
     ageGroup: "All Ages (Kids & Adults)",
     duration: "1 – 3+ Hours",
     idealFor: "Birthday Parties, Company Picnics, Festivals & Grand Openings",
@@ -206,8 +212,7 @@ const SERVICE_DETAILS: Record<string, ServiceDetailData> = {
     title: "Facepainters",
     eyebrow: "Theatrical & Circus Face Art",
     subtitle: "Hypo-allergenic water-based paints transforming kids into superheroes, butterflies, and unicorns",
-    image:
-      "https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=1000&q=80",
+    image: facepainters,
     ageGroup: "Toddlers, Kids & Teens",
     duration: "1 – 3+ Hours",
     idealFor: "Circus Themes, Birthday Parties, School Carnivals & Fairs",
@@ -241,8 +246,7 @@ const SERVICE_DETAILS: Record<string, ServiceDetailData> = {
     title: "Strolling Close-Up Magic",
     eyebrow: "Walk-Around & Table-Side Miracles",
     subtitle: "Intimate sleight-of-hand magic happening inches away—and often inside your guests' own hands",
-    image:
-      "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=1000&q=80",
+    image: strolling_magic,      
     ageGroup: "Teens & Adults",
     duration: "1 – 3 Hours",
     idealFor: "Cocktail Hours, Weddings, Corporate Dinners & Gala Receptions",
@@ -276,8 +280,7 @@ const SERVICE_DETAILS: Record<string, ServiceDetailData> = {
     title: "Visual Storytellers",
     eyebrow: "Giant Balloon Magic & Storytelling",
     subtitle: "Original interactive stories brought to life through giant balloon sculptures and stage magic",
-    image:
-      "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1000&q=80",
+    image: visual_storytellers,
     ageGroup: "Preschool through Elementary",
     duration: "35 – 45 Minutes",
     idealFor: "Libraries, Daycares, Schools, Churches & Reading Programs",
@@ -311,8 +314,7 @@ const SERVICE_DETAILS: Record<string, ServiceDetailData> = {
     title: "Clowns & Caricature Artists",
     eyebrow: "25+ Years of Zany Family Comedy",
     subtitle: "Classic friendly clowning, interactive birthday shows, and live keepsake caricatures",
-    image:
-      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1000&q=80",
+    image: clowns,
     ageGroup: "All Ages",
     duration: "1 – 3 Hours",
     idealFor: "Circus Themes, Company Picnics, Daycares & Birthday Parties",
@@ -346,8 +348,7 @@ const SERVICE_DETAILS: Record<string, ServiceDetailData> = {
     title: "Party Characters",
     eyebrow: "Superheroes & Special Appearances",
     subtitle: "Action-packed superhero visits with photo ops, themed magic shows, and balloon artistry",
-    image:
-      "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=1000&q=80",
+    image: party_characters,
     ageGroup: "Kids Ages 3–10",
     duration: "45 Minutes – 2 Hours",
     idealFor: "Themed Birthday Parties, Meet & Greets & Photo Sessions",
