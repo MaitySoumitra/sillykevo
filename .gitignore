@@ -9,8 +9,6 @@ out/
 coverage/
 
 # Environment variables and secrets
-.env
-.env.*
 !.env.example
 
 # Logs
@@ -22,9 +20,9 @@ pnpm-debug.log*
 # OS and editor files
 .DS_Store
 Thumbs.db
-.vscode/
 .idea/
 
 # Local tooling
 .cache/
 .vercel/
+config.bat

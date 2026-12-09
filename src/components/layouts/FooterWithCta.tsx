@@ -1,7 +1,7 @@
 import type { CSSProperties } from "react";
 import { Link } from "react-router-dom";
 import Icon, { type IconName } from "../common/Icon";
-import { NAV, SITE } from "@/data/site";
+import { NAV } from "@/data/site";
 
 /* ───────────── Typography & Hero Exact Letter Glyphs ───────────── */
 
@@ -103,7 +103,11 @@ function BrandLogo({ scale = "normal" }: { scale?: "normal" | "compact" }) {
       </span>
       <span className={`block font-normal text-white ${line2Class}`}>
         <Word text="EVENTS" />
-        <Spark className={`hero-twinkle relative -top-[.42em] ml-1.5 inline-block align-baseline text-cyan ${isCompact ? "h-2 w-2" : "h-3 w-3"}`} />
+        <Spark
+          className={`hero-twinkle relative -top-[.42em] ml-1.5 inline-block align-baseline text-cyan ${
+            isCompact ? "h-2 w-2" : "h-3 w-3"
+          }`}
+        />
       </span>
     </span>
   );
@@ -135,26 +139,20 @@ function ButtonPaintedMaskDef() {
   );
 }
 
-/* ───────────── Links & Contact ───────────── */
+/* ───────────── Real Links & Contact Data ───────────── */
 
-const SITE_MAP = [
-  { label: "Balloon Décor", to: "/service/balloon-artists" },
-  { label: "Services", to: "/services" },
-  { label: "Gallery", to: "/portfolio" },
-  { label: "News", to: "/news" },
-  { label: "About Us", to: "/about" },
-  { label: "Contact Us", to: "/contact" },
-];
-
-const QUICK_LINKS = [
-  { label: "Privacy & Policy", to: "/privacy" },
-  { label: "Terms of Service", to: "/terms" },
+const FEATURED_SERVICES = [
+  { label: "Magicians & Stage Shows", to: "/services" },
+  { label: "Balloon Artistry & Décor", to: "/services" },
+  { label: "Facepainting", to: "/services" },
+  { label: "Strolling Close-Up Magic", to: "/services" },
+  { label: "Kevo the Klown", to: "/services" },
 ];
 
 const CONTACT_INFO: [IconName, string, string | null][] = [
-  ["phone", SITE.phone || "(913) 202-0806", `tel:${SITE.phone || "9132020806"}`],
-  ["mail", SITE.email || "sillykevo@yahoo.com", `mailto:${SITE.email || "sillykevo@yahoo.com"}`],
-  ["pin", SITE.city || "Overland Park, KS", null],
+  ["phone", "(913) 202-0806", "tel:+19132020806"],
+  ["mail", "sillykevo@yahoo.com", "mailto:sillykevo@yahoo.com"],
+  ["pin", "Overland Park, KS", null],
 ];
 
 export default function FooterWithCta() {
@@ -245,25 +243,29 @@ export default function FooterWithCta() {
           {/* ───────────── 4-Column Footer Content ───────────── */}
           <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-12 lg:gap-8">
             
-            {/* Col 1: Hero Logo Matching Headline System + Stay in Touch */}
+            {/* Col 1: Hero Logo + Stay in Touch */}
             <div className="lg:col-span-4">
               <Link to="/" aria-label="Silly Kevo Events" className="inline-block transition-transform duration-300 hover:opacity-95">
                 <BrandLogo scale="normal" />
               </Link>
 
-              <div className="mt-6">
-                <p className="font-display text-sm font-bold uppercase tracking-wider text-white">
+              <p className="mt-4 max-w-xs text-xs leading-relaxed text-[#c3bdd8]">
+                Bringing magic, balloon artistry, comedy clowning, and unforgettable smiles to celebrations across Kansas City.
+              </p>
+
+              <div className="mt-5">
+                <p className="font-display text-xs font-bold uppercase tracking-wider text-white">
                   Stay In Touch
                 </p>
-                <div className="mt-3 flex items-center gap-2.5">
+                <div className="mt-2.5 flex items-center gap-2.5">
                   <a
-                    href="https://facebook.com"
+                    href="https://www.facebook.com"
                     target="_blank"
                     rel="noreferrer"
-                    aria-label="Facebook"
-                    className="grid h-9 w-9 place-items-center rounded-full border border-white/15 bg-white/5 text-white transition-all duration-200 hover:scale-110 hover:border-gold hover:bg-gold hover:text-ink"
+                    aria-label="Silly Kevo Events on Facebook"
+                    className="grid h-9 w-9 place-items-center rounded-full border border-white/15 bg-white/5 text-white transition-all duration-200 hover:scale-110 hover:border-gold hover:bg-gold hover:text-[#100b24]"
                   >
-                    <svg className="h-4 w-4 fill-currentColor" viewBox="0 0 24 24">
+                    <svg className="h-4 w-4 fill-current" viewBox="0 0 24 24">
                       <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" />
                     </svg>
                   </a>
@@ -271,32 +273,32 @@ export default function FooterWithCta() {
               </div>
             </div>
 
-            {/* Col 2: Site Map */}
-            <div className="lg:col-span-3">
-              <h4 className="mb-4 inline-flex items-center gap-2 text-base font-bold uppercase tracking-wider text-cyan" style={DISPLAY}>
-                <Spark className="h-3 w-3 text-gold" /> Site Map
-              </h4>
-              <ul className="space-y-2.5 text-sm text-[#c3bdd8]">
-                {SITE_MAP.map((item) => (
-                  <li key={item.label}>
-                    <Link
-                      to={item.to}
-                      className="transition duration-200 hover:translate-x-1 hover:text-[#fed700]"
-                    >
-                      {item.label}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* Col 3: Quick Links */}
+            {/* Col 2: Navigation Pages (Synced directly with NAV) */}
             <div className="lg:col-span-2">
               <h4 className="mb-4 inline-flex items-center gap-2 text-base font-bold uppercase tracking-wider text-cyan" style={DISPLAY}>
-                <Spark className="h-3 w-3 text-gold" /> Quick Links
+                <Spark className="h-3 w-3 text-gold" /> Explore
               </h4>
               <ul className="space-y-2.5 text-sm text-[#c3bdd8]">
-                {QUICK_LINKS.map((item) => (
+                {NAV.map((item) => (
+                  <li key={item.to}>
+                    <Link
+                      to={item.to}
+                      className="transition duration-200 hover:translate-x-1 hover:text-[#fed700]"
+                    >
+                      {item.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {/* Col 3: Entertainment Services */}
+            <div className="lg:col-span-3">
+              <h4 className="mb-4 inline-flex items-center gap-2 text-base font-bold uppercase tracking-wider text-cyan" style={DISPLAY}>
+                <Spark className="h-3 w-3 text-gold" /> Entertainment
+              </h4>
+              <ul className="space-y-2.5 text-sm text-[#c3bdd8]">
+                {FEATURED_SERVICES.map((item) => (
                   <li key={item.label}>
                     <Link
                       to={item.to}
@@ -309,7 +311,7 @@ export default function FooterWithCta() {
               </ul>
             </div>
 
-            {/* Col 4: Contact Info */}
+            {/* Col 4: Real Contact Info */}
             <div className="lg:col-span-3">
               <h4 className="mb-4 inline-flex items-center gap-2 text-base font-bold uppercase tracking-wider text-cyan" style={DISPLAY}>
                 <Spark className="h-3 w-3 text-gold" /> Contact
@@ -336,15 +338,9 @@ export default function FooterWithCta() {
 
           {/* ───────────── Dividerless Copyright Section ───────────── */}
           <div className="mt-12 flex flex-col items-center justify-between gap-3 text-center sm:flex-row sm:text-left">
-            <div className="flex items-center gap-2">
-              <span className="text-xs text-[#8e85ad]">
-                © {new Date().getFullYear()} Silly Kevo.
-              </span>
-              
-              <span className="text-xs text-[#8e85ad]">
-                All rights reserved.
-              </span>
-            </div>
+            <p className="text-xs text-[#8e85ad]">
+              © {new Date().getFullYear()} Silly Kevo Events. All rights reserved.
+            </p>
 
             <p className="text-xs text-white/30">
               Professional magic, balloon artistry &amp; interactive entertainment

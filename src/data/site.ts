@@ -10,11 +10,11 @@ import g8 from "@/assets/gallery-8.svg";
 
 // ✏️ Edit the client's details here – every page reads from this file.
 export const SITE = {
-  name: "Your Magician Name",
-  role: "Magician & Mentalist",
-  phone: "(000) 000-0000",
-  email: "hello@yourmagician.com",
-  city: "Your City, ST",
+  name: "Silly Kevo Events",
+  role: "Magician, Balloon Artist & Family Entertainer",
+  phone: "(913) 202-0806",
+  email: "sillykevo@yahoo.com",
+  city: "Overland Park, KS",
 };
 
 export const NAV = [

@@ -1,8 +1,9 @@
 import { useState, type CSSProperties } from "react";
 import { Link } from "react-router-dom";
-import birthDayImg from "@/assets/about-bg.png";
-import specialMoments from "@/assets/abut_img.png"
-import beautifulCelebrations from "@/assets/4_magic.jpg"
+import magicians from "@/assets/abut_img.png"
+import facepainters from "../../../../assets/facepainters.png"
+import clowns from "../../../../assets/clowns.jpg"
+
 /* ───────────── Typography & Sparkle Glyphs ───────────── */
 
 const DISPLAY = {
@@ -105,7 +106,7 @@ const ALL_STARS: StarProfile[] = [
     role: "COMEDY MAGICIAN",
     badge: "Comedy Magician",
     bio: "For Company Parties Kevo the Magician can provide Magical Entertainment via his Stand-Up Magic Show lasting anywhere from 30-45 minutes. Combining Magic skills along with his feats of Mentalism he is sure to be a hit amongst the adult crowd. He can even tailor his shows to fit a theme the event would like to emphasize.",
-    image:birthDayImg,
+    image:magicians,
   },
   {
     id: "facepainter",
@@ -113,7 +114,7 @@ const ALL_STARS: StarProfile[] = [
     role: "FACEPAINTER",
     badge: "Facepainter",
     bio: "We offer Facepainters to any event when you want to have something special. Using only hypo-allergenic industry standard water-based paints we offer a gentle, smooth and friendly face paint product that will delight kids of all ages! From Spiderman, Butterflies, and Unicorns its evident they love it when their big smile lights up.",
-    image:specialMoments,
+    image:facepainters,
   },
   {
     id: "klown",
@@ -121,7 +122,7 @@ const ALL_STARS: StarProfile[] = [
     role: "ALL STAR KLOWN",
     badge: "All Star Klown",
     bio: "Kevo the Klown has been performing and entertaining kids of all ages for over 25 years! His zany interactive Birthday Party Magic Shows are great for birthday parties where he makes the child the star! He can also offer Facepainting and Balloon Artistry which is a complete package that will definitely highlight that celebration.",
-    image:beautifulCelebrations,
+    image:clowns,
   },
 ];
 
@@ -200,7 +201,7 @@ export default function HomeAllStars() {
                   src={ALL_STARS[0].image}
                   alt={ALL_STARS[0].name}
                   loading="lazy"
-                  className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                  className="h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
                 />
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent" />
                 <div className="pointer-events-none absolute bottom-4 left-5 flex items-center gap-1.5">

@@ -1,5 +1,5 @@
 import type { CSSProperties } from "react";
-
+import magicians from "@/assets/abut_img.png";
 const DISPLAY = {
   fontFamily:
     "'Bebas Neue', 'Oswald', 'Anton', Impact, 'Arial Narrow Bold', sans-serif",
@@ -144,7 +144,7 @@ export default function AboutBioSection() {
               }}
             >
               <img
-                src="https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=1000&q=80"
+                src={magicians}
                 alt="Silly Kevo on stage"
                 loading="lazy"
                 className="h-full w-full object-cover transition-transform duration-700 ease-out hover:scale-105"

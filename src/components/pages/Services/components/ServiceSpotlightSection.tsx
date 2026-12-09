@@ -1,5 +1,7 @@
 import type { CSSProperties } from "react";
 import { Link } from "react-router-dom";
+import child_magician from "../../../../assets/child_magician.png";
+import strolling_magic from "../../../../assets/strolling-magic.png";
 
 const DISPLAY = {
   fontFamily:
@@ -83,15 +85,14 @@ const SPOTLIGHTS = [
     date: "Sat, 14 Dec, 2026",
     desc: "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.",
     image:
-      "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=1000&q=80",
+      child_magician,
     reverse: false,
   },
   {
     title: "CONTRARY TO POPULAR",
     date: "Sat, 30 Dec, 2026",
     desc: "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.",
-    image:
-      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1000&q=80",
+    image: strolling_magic,
     reverse: true,
   },
 ];
