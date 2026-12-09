@@ -6,6 +6,7 @@ import Services from "@/components/pages/Services/Services";
 import Portfolio from "@/components/pages/Portfolio/Portfolio";
 import Testimonials from "@/components/pages/Testimonials/Testimonials";
 import Contact from "@/components/pages/Contact/Contact";
+import ServiceDetails from "@/components/pages/Home/ServiceDetails";
 
 export default function AppRoutes() {
   return (
@@ -18,6 +19,7 @@ export default function AppRoutes() {
         <Route path="testimonials" element={<Testimonials />} />
         <Route path="contact" element={<Contact />} />
         <Route path="*" element={<Home />} />
+        <Route path="/service/:slug" element={<ServiceDetails/>} />
       </Route>
     </Routes>
   );

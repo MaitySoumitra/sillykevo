@@ -1,5 +1,12 @@
 import type { CSSProperties, ReactNode } from "react";
 import { Link } from "react-router-dom";
+import child_magician from "../../../../assets/child_magician.png";
+import balloon_artists from "../../../../assets/balloon-artists.png";
+import visual_storytellers from "../../../../assets/visual-storytellers.png";
+import facepainters from "../../../../assets/facepainters.png";
+import strolling_magic from "../../../../assets/strolling-magic.png";
+import clowns from "../../../../assets/clowns.jpg";
+import party_characters from "../../../../assets/party-characters.png";
 
 const DISPLAY = {
   fontFamily:
@@ -181,7 +188,7 @@ const ALL_SERVICES: ServiceItem[] = [
     title: "We Offer Magicians",
     icon: ICONS.hat,
     image:
-      "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=1000&q=80",
+      child_magician,
     imageAlt: "Magician performing with children",
     text: "For Children's Birthday Parties you may want to book Kevo the Magic Klown who is perfect for children aged 3-7 yrs old. A high-energy show along with an animated Clown is sure to be a hit with the youngsters! We advise Silly Kevo the Magician for kids 8 years old and up. He brings nonsense and comic fun to the older kids while still injecting wonder and mystery in his Magic Shows. For the older kids tween, teens, and adults…",
   },
@@ -190,7 +197,7 @@ const ALL_SERVICES: ServiceItem[] = [
     title: "Balloon Artists",
     icon: ICONS.balloon,
     image:
-      "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1000&q=80",
+      balloon_artists,
     imageAlt: "Balloon Artist creations",
     text: "We offer skilled Balloon Artists or Balloon Twisters as they are sometimes called. This can make any event 'pop' as they say! Kids and Adults alike love having their own balloon creation made right in front of them. We do pick our balloons fresh from the balloon garden daily! From animals such as Lions, and Tigers, and Bears, Oh My! to Flowers, Butterflies, and Balloon Headbands they are a must need for our enthusiastic crowds!",
   },
@@ -199,7 +206,7 @@ const ALL_SERVICES: ServiceItem[] = [
     title: "Facepainters",
     icon: ICONS.masks,
     image:
-      "https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=1000&q=80",
+      facepainters,
     imageAlt: "Facepainter with painted smiling child",
     text: "We offer Facepainters to any event when you want to have something special. Using only hypo-allergenic industry standard water-based paints we offer a gentle, smooth and friendly face free product that will delight kids of all ages! From Spiderman, Butterflies, and Unicorns its evident they love it when their big smile crosses on their delighted faces! If you have a circus themed event, then you may want Kevo the Klown Facepainter which will add the aesthetic to the event. Dressed…",
   },
@@ -208,7 +215,7 @@ const ALL_SERVICES: ServiceItem[] = [
     title: "Strolling Close-Up Magic",
     icon: ICONS.wand,
     image:
-      "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=1000&q=80",
+      strolling_magic,
     imageAlt: "Magician close up strolling table show",
     text: "We offer Strolling Close-Up Magic for any event where guests are talking and hanging out such as cocktail parties and where they interact in a more casual manner of small groups. As the Walk-Around Magician goes from table to table as in Table-Side Magic or group to group, he performs for the guests mini-miracles up-close and sometimes in their own hands! The guests are left in wonder and awe and even outbursts of laughter and delight that will forge memories…",
   },
@@ -217,7 +224,7 @@ const ALL_SERVICES: ServiceItem[] = [
     title: "Visual Storytellers",
     icon: ICONS.story,
     image:
-      "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1000&q=80",
+      visual_storytellers,
     imageAlt: "Giant balloon visual storytelling shark",
     text: "We offer Visual Storytelling to many events such as Birthday Parties, Children's Parties, Libraries, Daycares, Schools, and Churches. We tell our stories through the medium of Large Balloons combining the visual of Magic effects that create a unique Balloon Magic Show! Kevo has developed this new concept by combining the arts of Balloon Creations along with his magic skills to create a Visual Storytelling concept that has all ages captivated with the highly visual balloons that are being presented. It's…",
   },
@@ -225,8 +232,7 @@ const ALL_SERVICES: ServiceItem[] = [
     slug: "clowns-and-caricature-artists",
     title: "Clowns and Caricature Artists",
     icon: ICONS.clown,
-    image:
-      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1000&q=80",
+    image: clowns,
     imageAlt: "Kevo the Klown on balloon motorcycle",
     text: "We offer Clowns for Children's Parties or any special event such as circus themed events at companies, picnics, libraries, schools, or daycares. Kevo the Klown has been performing and entertaining kids of all ages for over 25 years! His zany interactive Birthday Party Magic Shows are great for birthday parties where he makes the child the star! He can also offer Facepainting and Balloon Artistry which is a complete package that will definitely highlight that special event for years to…",
   },
@@ -234,8 +240,7 @@ const ALL_SERVICES: ServiceItem[] = [
     slug: "party-characters",
     title: "Party Characters",
     icon: ICONS.character,
-    image:
-      "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=1000&q=80",
+    image: party_characters,
     imageAlt: "Superhero character appearance",
     text: "We offer Party Characters for Children's Parties, Children's Birthday Parties or Special Event Appearances of one of our favorite Characters. Meet our Superhero Team! We offer Batman and Spiderman for our two most popular Superheroes. They can appear at your Children's party for picture taking moments! For additional fees they can perform their Superhero Magic Show, they can offer Superhero Themed Balloon Artistry, and Facepainting that will be a huge hit for the youngsters! Our other Characters we offer are…",
   },
